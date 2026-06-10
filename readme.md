@@ -42,12 +42,14 @@ experience of the challenge for other developers who find this repository.
 * [Target sum exists](/target-sum-exists/)
 * [Balanced Parentheses](/balanced-parens/)
 * [Add eventing](/add-eventing/)
+* [Tree Constructor](/tree-constructor/)
 
 ### Advanced
 
 * [Object diffing](/object-diff/)
 * [Recreate setInterval](/setinterval/)
 * [Recreate Promise.all](/promise-dot-all/)
+* [Bracket Combination](/bracket-combinations/)
 
 ## Relevant Reading
 
